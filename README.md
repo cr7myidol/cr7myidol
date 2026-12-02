@@ -5,9 +5,12 @@
 📐 아키텍처 노트: [architecture-notes](https://github.com/cr7myidol/architecture-notes)
 
 ----
-### Personal stats:
-<details open>
-  <summary>Highlights / Proficiencies</summary>
+### ⚽ Starting XI
+
+![Starting XI](./profile-3d-contrib/lineup.svg)
+
+<details>
+  <summary>선수 소개 (Highlights / Proficiencies)</summary>
 
   <br/>
 
@@ -78,7 +81,7 @@
   - 🔧 Infra & Etc.: Docker, AWS, GitLab CI, GitHub Actions, Prometheus, Grafana
 </details>
 
-### 💪 Skills
+### 🎽 Kit · Skills
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
@@ -94,4 +97,6 @@
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 
 ----
-![](./profile-3d-contrib/profile-night-rainbow.svg)
+### 📊 Season Stats
+
+![Season stats](./profile-3d-contrib/season.svg)
