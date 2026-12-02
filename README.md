@@ -1,11 +1,9 @@
-I build backends where state and money have to be exactly right.
+백엔드 개발자입니다. 전기차 충전기랑 통신하는 서버, 결제 쪽 일을 주로 합니다.
 
-상태와 금액이 정확해야 하는 시스템을 만들고 운영합니다.
+요즘 하는 것
 
-- **EV charging** — 충전 관제 시스템(CSMS), OCPP 1.6 / 2.0.1 충전기 통신 서버
-- **Payments & ledgers** — 청구·정산, 잔고 원장, 배치
-- **Migrations** — 단일 서버를 업무별 서버로 옮기는 무중단 전환
+- OCPP 충전기 통신 서버 (1.6, 2.0.1)
+- 충전 관제 시스템
+- 오래된 서버 쪼개서 옮기기
 
-<samp>Java · Spring · Vert.x · Python · FastAPI · PostgreSQL · Redis · RabbitMQ · TypeScript · React</samp>
-
-> 배포 성공과 동작 확인은 다릅니다.
+Java, Spring, Python, PostgreSQL을 제일 많이 씁니다.
