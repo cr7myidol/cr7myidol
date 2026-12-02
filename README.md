@@ -1,4 +1,4 @@
-<img src="https://github.com/cr7myidol.png" width="180" align="right" alt="profile"/>
+<p align="center"><img src="./assets/team.jpg" width="100%" alt="team"/></p>
 
 백엔드 개발자 · 인프라와 백엔드에 관심 🔌
 
@@ -7,7 +7,7 @@
 ----
 ### ⚽ 주요 성과
 
-![주요 성과](./profile-3d-contrib/lineup.svg)
+![주요 성과](./profile-3d-contrib/lineup-xi.svg)
 
 <details>
   <summary>상세 보기 (주요 성과 · 보유 기술)</summary>
