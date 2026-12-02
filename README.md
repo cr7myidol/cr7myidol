@@ -83,9 +83,9 @@ Hi! I’m a backend developer building EV charging and payment systems — from 
 
 ### 🎮 Half-time Game
 
-<a href="https://cr7myidol.github.io/siu-penalty/"><img src="./assets/penalty-preview-2.png" alt="SIU Penalty — click to play" width="300"></a>
+<a href="https://cr7myidol.github.io/siu-penalty/?v=2"><img src="./assets/penalty-preview-2.png" alt="SIU Penalty — click to play" width="300"></a>
 
-[![Play SIU Penalty](https://img.shields.io/badge/▶_PLAY-SIU_PENALTY-FEBE10?style=for-the-badge&labelColor=00529F)](https://cr7myidol.github.io/siu-penalty/)
+[![Play SIU Penalty](https://img.shields.io/badge/▶_PLAY-SIU_PENALTY-FEBE10?style=for-the-badge&labelColor=00529F)](https://cr7myidol.github.io/siu-penalty/?v=2)
 [![Play 2048](https://img.shields.io/badge/▶_PLAY-2048-FEBE10?style=for-the-badge&labelColor=00529F)](https://cr7myidol.github.io/2048/)
 
 - SIU Penalty: 직접 만든 승부차기 게임, 조준 → 공 타격 지점 → 파워 게이지 순서로 슛
