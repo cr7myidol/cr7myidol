@@ -91,7 +91,7 @@ def main(path):
     forks = sum(r["forkCount"] for r in v["repositories"]["nodes"])
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 850" width="1280" height="850">'
            f'<style>.t{{font:22px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#fff}}.n{{font:bold 32px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#f5b82e}}</style>'
-           f'<rect width="1280" height="850" fill="#00000f"/>{bars(weeks)}{radar(vals, 1010, 190, 130)}{donut(langs, 190, 640, 120)}'
+           f'<rect width="1280" height="850" fill="#00000f"/>{bars(weeks)}{radar(vals, 1010, 190, 130) if os.environ.get("RADAR") else ""}{donut(langs, 190, 640, 120)}'
            f'<text x="470" y="800" class="n">{c["contributionCalendar"]["totalContributions"]}</text>'
            f'<text x="470" y="800" class="t" dx="{18*len(str(c["contributionCalendar"]["totalContributions"]))+14}">contributions</text>'
            f'<text x="800" y="800" class="t">★ {stars}</text><text x="900" y="800" class="t">⑂ {forks}</text></svg>')
