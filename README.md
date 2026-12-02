@@ -5,16 +5,16 @@
 📐 아키텍처 노트: [architecture-notes](https://github.com/cr7myidol/architecture-notes)
 
 ----
-### ⚽ Starting XI
+### ⚽ 주요 성과
 
-![Starting XI](./profile-3d-contrib/lineup.svg)
+![주요 성과](./profile-3d-contrib/lineup.svg)
 
 <details>
-  <summary>선수 소개 (Highlights / Proficiencies)</summary>
+  <summary>상세 보기 (주요 성과 · 보유 기술)</summary>
 
   <br/>
 
-  <strong>Highlights</strong>
+  <strong>주요 성과</strong>
 
   ⭐ <strong>OCPP 충전기 통신 서버</strong><br/>
   <sub>전기차 충전기와 서버 간 국제 통신 규격(OCPP) 처리 서버</sub>
@@ -73,7 +73,7 @@
 
   <br/>
 
-  <strong>Proficiencies</strong>
+  <strong>보유 기술</strong>
   - 📚 Languages: Java, Python, TypeScript, PHP
   - 🛠 Backend: Spring Boot, Spring Batch, Vert.x, FastAPI, Node.js
   - 🗄 Data: PostgreSQL, MySQL, Redis, RabbitMQ

@@ -49,8 +49,8 @@ def player(no, x, y, name, sub):
 
 
 svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">{pitch()}'
-       f'<text x="48" y="58" font-family="{FONT}" font-size="30" font-weight="800" fill="#fff">STARTING XI</text>'
-       f'<text x="270" y="58" font-family="{FONT}" font-size="16" fill="{GOLD}">4-3-3 · career highlights</text>'
+       f'<text x="48" y="58" font-family="{FONT}" font-size="30" font-weight="800" fill="#fff">주요 성과</text>'
+       f'<text x="190" y="58" font-family="{FONT}" font-size="16" fill="{GOLD}">4-3-3</text>'
        f'<text x="{W-48}" y="58" text-anchor="end" font-family="{FONT}" font-size="15" fill="#9fb8a6">공격 ↑</text>'
        + "".join(player(*p) for p in PLAYERS) + "</svg>")
 open(sys.argv[1], "w").write(svg)
