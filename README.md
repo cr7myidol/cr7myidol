@@ -2,16 +2,20 @@
 
 ----
 ### Personal stats:
-<details>
+<details open>
   <summary>Highlights / Proficiencies</summary>
 
   <br/>
 
   <strong>Highlights</strong>
-  - ⭐ OCPP 1.6 충전기 통신 서버를 만들어 공인 시험소의 국제 인증 시험을 통과했습니다.
-  - ⭐ 충전 관제 시스템(CSMS)과 앱 API를 한 서버에서 떼어 내 다시 만들고 운영으로 옮겼습니다.
-  - ⭐ 오래된 단일 서버 ERP를 업무별 서버로 쪼개 서비스 중단 없이 전환했습니다.
-  - ⭐ 차량을 꽂기만 하면 충전이 시작되는 오토차징 서버 기능을 개발하고 실차로 검증했습니다.
+  - ⭐ <strong>OCPP 충전기 통신 서버</strong> — 1.6 전 기능을 구현해 공인 시험소의 국제 인증 시험을 통과했고, 2.0.1 서버도 만들었습니다.
+  - ⭐ <strong>충전 관제 시스템(CSMS)</strong> — 충전소·충전기·회원·결제·정산을 한 화면에서 보는 운영 콘솔과 API, 원격 시작·정지까지 만들고 운영합니다.
+  - ⭐ <strong>코인 거래소</strong> — 주문·체결·잔고 원장 백엔드와 실시간 시세·차트 서버, 관리자 시스템을 만들었습니다.
+  - ⭐ <strong>코인 지갑·오프라인 결제</strong> — 입출금 처리, QR·NFC·BLE로 인터넷 없이 결제하고 다시 연결되면 원장과 맞추는 구조를 만들었습니다.
+  - ⭐ <strong>결제(PG) 모듈</strong> — 카드 결제 연동과 지급·매입·정산 모듈을 개발했습니다.
+  - ⭐ <strong>ERP 전환</strong> — 오래된 단일 서버를 업무별 서버로 쪼개 서비스 중단 없이 옮겼습니다.
+  - ⭐ <strong>오토차징</strong> — 차량을 꽂기만 하면 충전이 시작되는 서버 기능을 개발하고 실차로 검증했습니다.
+  - ⭐ <strong>앱 출시</strong> — Android·iOS 앱을 직접 만들어 스토어에 올렸습니다.
 
   <br/>
 
@@ -19,7 +23,8 @@
   - 📚 Languages: Java, Python, TypeScript, PHP
   - 🛠 Backend: Spring Boot, Spring Batch, Vert.x, FastAPI, Node.js
   - 🗄 Data: PostgreSQL, MySQL, Redis, RabbitMQ
-  - 🔧 Ops & Etc.: Docker, AWS, GitLab CI, GitHub Actions, Grafana
+  - 📡 Realtime: WebSocket, TCP, OCPP, FCM
+  - 🔧 Infra & Etc.: Docker, AWS, GitLab CI, GitHub Actions, Prometheus, Grafana
 </details>
 
 ### 💪 Skills
@@ -33,3 +38,6 @@
 ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white)
+
+----
+![](./profile-3d-contrib/profile-night-rainbow.svg)
