@@ -1,4 +1,8 @@
+<img src="https://github.com/cr7myidol.png" width="180" align="right" alt="profile"/>
+
 백엔드 개발자 · 인프라와 백엔드에 관심 🔌
+
+📐 아키텍처 노트: [architecture-notes](https://github.com/cr7myidol/architecture-notes)
 
 ----
 ### Personal stats:
@@ -32,6 +36,14 @@
 
   - 입출금 처리, QR·NFC·BLE 근거리 결제 개발
   - 재접속 시 원장 대사·정산 구조 설계 및 구현
+
+  ⭐ <strong>MSA 전환·아키텍처 설계</strong><br/>
+  <sub>단일 서버 시스템을 업무별 서비스로 나누는 구조 설계와 전환</sub>
+
+  - 서비스별 DB, 게이트웨이, 메시지 큐 기반 이벤트(outbox / inbox) 구조 설계
+  - 업무 단위 점진 전환(strangler) 및 되쓰기·되돌리기 절차 수립
+  - 인증 서비스 분리, 갱신 토큰 회전·재사용 탐지 적용
+  - 정리: <a href="https://github.com/cr7myidol/architecture-notes">architecture-notes</a>
 
   ⭐ <strong>결제(PG) 모듈</strong><br/>
   <sub>쇼핑몰과 카드사 사이 결제 대행 시스템</sub>
