@@ -1,6 +1,6 @@
 <p align="center"><img src="./assets/team.jpg" width="100%" alt="team"/></p>
 
-백엔드 개발자 · 인프라와 백엔드에 관심 🔌
+Hi! I’m a backend developer building EV charging and payment systems — from OCPP charger servers to ledgers and deploy pipelines. I care about correct data, clear structure, and infrastructure that is easy to operate. ⚽
 
 📐 아키텍처 노트: [architecture-notes](https://github.com/cr7myidol/architecture-notes)
 
