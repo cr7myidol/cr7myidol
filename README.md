@@ -100,3 +100,10 @@ Hi! I’m a backend developer building EV charging and payment systems — from 
 ### 📊 Season Stats
 
 ![Season stats](./profile-3d-contrib/season.svg)
+
+### 🎮 Half-time Game
+
+[![Play 2048](https://img.shields.io/badge/▶_PLAY-2048-FEBE10?style=for-the-badge&labelColor=00529F)](https://cr7myidol.github.io/2048/)
+
+- 하프타임용 퍼즐 게임 2048, 브라우저에서 바로 실행
+- 원작: [gabrielecirulli/2048](https://github.com/gabrielecirulli/2048) (MIT License) 포크
