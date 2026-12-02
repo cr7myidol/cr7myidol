@@ -81,6 +81,17 @@ Hi! I’m a backend developer building EV charging and payment systems — from 
   - 🔧 Infra & Etc.: Docker, AWS, GitLab CI, GitHub Actions, Prometheus, Grafana
 </details>
 
+### 🎮 Half-time Game
+
+<a href="https://cr7myidol.github.io/siu-penalty/"><img src="./assets/penalty-preview.png" alt="SIU Penalty — click to play" width="300"></a>
+
+[![Play SIU Penalty](https://img.shields.io/badge/▶_PLAY-SIU_PENALTY-FEBE10?style=for-the-badge&labelColor=00529F)](https://cr7myidol.github.io/siu-penalty/)
+[![Play 2048](https://img.shields.io/badge/▶_PLAY-2048-FEBE10?style=for-the-badge&labelColor=00529F)](https://cr7myidol.github.io/2048/)
+
+- SIU Penalty: 직접 만든 승부차기 게임, 골대 안을 눌러 슛, 5번 차서 점수 집계
+- 2048: 레알 마드리드 색으로 바꾼 퍼즐 게임, 원작 [gabrielecirulli/2048](https://github.com/gabrielecirulli/2048) (MIT License) 포크
+- 그림이나 버튼을 누르면 새 화면에서 실행
+
 ### 🎽 Kit · Skills
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -100,10 +111,3 @@ Hi! I’m a backend developer building EV charging and payment systems — from 
 ### 📊 Season Stats
 
 ![Season stats](./profile-3d-contrib/season.svg)
-
-### 🎮 Half-time Game
-
-[![Play 2048](https://img.shields.io/badge/▶_PLAY-2048-FEBE10?style=for-the-badge&labelColor=00529F)](https://cr7myidol.github.io/2048/)
-
-- 하프타임용 퍼즐 게임 2048, 브라우저에서 바로 실행
-- 원작: [gabrielecirulli/2048](https://github.com/gabrielecirulli/2048) (MIT License) 포크
